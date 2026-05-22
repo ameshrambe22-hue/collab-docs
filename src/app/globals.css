@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Tiptap editor styles */
+.tiptap-editor {
+  outline: none;
+  min-height: 100%;
+}
+
+.tiptap-editor h1 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+  margin-top: 1.5rem;
+  color: #1a1917;
+}
+
+.tiptap-editor h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  margin-top: 1.25rem;
+  color: #1a1917;
+}
+
+.tiptap-editor h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 0.4rem;
+  margin-top: 1rem;
+  color: #1a1917;
+}
+
+.tiptap-editor p {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 0.75rem;
+  color: #3d3b37;
+}
+
+.tiptap-editor ul,
+.tiptap-editor ol {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tiptap-editor ul {
+  list-style-type: disc;
+}
+
+.tiptap-editor ol {
+  list-style-type: decimal;
+}
+
+.tiptap-editor li {
+  line-height: 1.75;
+  color: #3d3b37;
+  margin-bottom: 0.25rem;
+}
+
+.tiptap-editor p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #a09e9a;
+  pointer-events: none;
+  height: 0;
+}
+
+/* Toolbar active states */
+.toolbar-btn {
+  @apply p-1.5 rounded text-ink-muted hover:bg-surface-raised hover:text-ink transition-colors;
+}
+
+.toolbar-btn.is-active {
+  @apply bg-brand-100 text-brand-600;
+}
+
+/* Save indicator */
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translateY(4px); }
+  20%  { opacity: 1; transform: translateY(0); }
+  80%  { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.save-indicator {
+  animation: fadeInOut 2s ease forwards;
+}
