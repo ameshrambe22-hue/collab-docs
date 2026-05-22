@@ -15,7 +15,7 @@
 | `package.json`         | Dependencies and scripts                                |
 
 ## Live Deployment
-URL: `[DEPLOY_URL]`
+URL: `https://collab-docs-56o0dqfy1-ankur5.vercel.app/`
 
 ## Test Accounts
 | Email               | Password    |
